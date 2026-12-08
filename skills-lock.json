@@ -1,0 +1,37 @@
+{
+  "skills": {
+    "agent-browser": {
+      "commit": "8dc3af3a7ad06c3972af19dd2a20d80f14c51b11",
+      "computedHash": "c3d8b82b1b229c3697cf5f21b5202375a7e6aea21c7059ab30f0bc6972664a98",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "git@github.com:felix-matrix/agent-skills.git",
+      "sourceType": "git",
+      "sourceUrl": "git@github.com:felix-matrix/agent-skills.git"
+    },
+    "archify": {
+      "commit": "8dc3af3a7ad06c3972af19dd2a20d80f14c51b11",
+      "computedHash": "dcc4821a0dd36701d56e571910de4e20ca99a036810a3ba4d4261b0f078ad7a1",
+      "skillPath": "skills/archify/SKILL.md",
+      "source": "git@github.com:felix-matrix/agent-skills.git",
+      "sourceType": "git",
+      "sourceUrl": "git@github.com:felix-matrix/agent-skills.git"
+    },
+    "nature-writing": {
+      "commit": "8dc3af3a7ad06c3972af19dd2a20d80f14c51b11",
+      "computedHash": "ebf251effcc35da9c9417a47807175ad917a7fcf17335f0dbd8ea0e6ed108e00",
+      "skillPath": "skills/nature-writing/SKILL.md",
+      "source": "git@github.com:felix-matrix/agent-skills.git",
+      "sourceType": "git",
+      "sourceUrl": "git@github.com:felix-matrix/agent-skills.git"
+    },
+    "web-artifacts-builder": {
+      "commit": "8dc3af3a7ad06c3972af19dd2a20d80f14c51b11",
+      "computedHash": "7a081b86fd5068d3ca2c4d9c059956634feff65ccbf1c39c3d34a6e5d0971139",
+      "skillPath": "skills/web-artifacts-builder/SKILL.md",
+      "source": "git@github.com:felix-matrix/agent-skills.git",
+      "sourceType": "git",
+      "sourceUrl": "git@github.com:felix-matrix/agent-skills.git"
+    }
+  },
+  "version": 2
+}

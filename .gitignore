@@ -50,3 +50,11 @@ Icon
 Network Trash Folder
 Temporary Items
 .apdisk
+# Project
+node_modules/
+dist/
+output/
+coverage/
+
+# archify diagram work folders
+.archify/
